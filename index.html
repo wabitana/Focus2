@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FOCUS Care</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">FOCUS</h2>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Attendance</a>
+      <a href="#">Users</a>
+      <a href="#">Groups</a>
+      <a href="#">Reports</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Top Bar -->
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <div class="profile">
+        <span>Admin</span>
+      </div>
+    </header>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card">
+        <h3>Total Students</h3>
+        <p>120</p>
+      </div>
+      <div class="card">
+        <h3>Active Members</h3>
+        <p>95</p>
+      </div>
+      <div class="card">
+        <h3>Inactive</h3>
+        <p>25</p>
+      </div>
+    </section>
+
+    <!-- Attendance Table -->
+    <section class="table-section">
+      <h2>Recent Attendance</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Status</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>John Doe</td>
+            <td class="present">Present</td>
+            <td>Sunday Fellowship</td>
+          </tr>
+          <tr>
+            <td>Jane Smith</td>
+            <td class="absent">Absent</td>
+            <td>Prayer Night</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
